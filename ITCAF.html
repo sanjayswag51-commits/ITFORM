@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT CAF</title>
+    <link rel="stylesheet" href="ITCAF.css">
+</head>
+
+<style>
+    body{
+        background-color: #eaf0f6;
+    }
+
+    h2{
+        color: darkblue;
+
+    }
+
+    .a{
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 90px;
+        border: 1px solid black;
+        border-radius: 15px;
+        padding: 50px;
+        background-color:white;
+
+    }
+    input[type="file"]{
+        border:2px solid black;
+        width:100%;
+        padding:5px;
+        border-radius: 5px;
+    }
+
+
+    hr{
+        style="border-width: 2px;
+     border-color: rgb(145, 145, 206);
+     }
+</style>
+<body>
+    <div class="a">
+    <h1 style="text-align: center; color:darkblue;">IT Course Admission Form</h1>
+    <br>
+    
+    <h2>1. Personal Information</h2>
+    <hr style="border: 1px solid lightseagreen;">
+    <br>
+
+    <label><b>Full Name</b></label>
+    <br>
+    <input style="padding: 5px 870px 5px 5px; border-radius: 5px" type="text" placeholder="Enter Your Full Name">
+    <br><br>
+
+    <label><b>Email Address</b></label>
+    <br>
+    <input style="padding: 5px 870px 5px 5px; border-radius: 5px" type="text" placeholder="Enter Your Email">
+    <br><br>
+
+    <label><b>Mobile Number</b></label>
+    <br>
+    <input style="padding: 5px 870px 5px 5px; border-radius: 5px" type="text" placeholder="Enter 10 digit mobile number">
+    <br><br>
+
+    <label><b>Date of Birth</b></label>
+    <br>
+    <input style="padding: 5px 930px 5px 5px; border-radius: 5px;" type="date">
+    <br><br>
+
+    <label><b>Gender</b></label>
+    <br>
+    <input type="radio" name="Gender"> Male</input>&nbsp;<input type="radio" name="Gender"> Female</input>&nbsp;
+    <input type="radio" name="Gender"> Other</input>
+    <br>
+    <br>
+
+    <label><b>Upload Profile Photo</b></label>
+    <br>
+    <input type="file">
+    <br><br>
+
+
+    <h2>2. Educational Details</h2>
+    <hr style="border: 1px solid lightseagreen;">
+    <br>
+
+    <label for="Qualification"><b>Highest Qualification</b></label>
+    <br>
+    <select style="padding: 5px 908px 5px 5px; border: 2px solid black; border-radius: 5px">
+        <option value="selected disabled">Select Qualification</option>
+        <option value="10th">10th</option>
+        <option value="12th">12th</option>
+        <option value="Diploma">Diploma</option>
+        <option value="UG">UG</option>
+        <option value="PG">PG</option>
+    </select>
+    <br><br>
+
+    <label><b>College Name</b></label>
+    <br>
+    <input style="padding: 5px 870px 5px 5px; border-radius: 5px" type="text" placeholder="Enter College Name">
+    <br><br>
+
+    <label><b>Year of Passing</b></label>
+    <br>
+    <input style="padding: 5px 870px 5px 5px; border-radius: 5px" type="number">
+    <br><br>
+
+    <label><b>Percentage</b></label>
+    <br>
+    <input style="padding: 5px 870px 5px 5px; border-radius: 5px" type="text" placeholder="Enter Percentage">
+    <br><br>
+
+
+    <h2>3. Course Selection</h2>
+    <hr style="border: 1px solid lightseagreen;">
+    <br>
+
+    <label for="Course"><b>Select Course</b></label>
+    <br>
+    <select style="padding: 5px 908px 5px 5px; border: 2px solid black; border-radius: 5px">
+        <option value="selected disabled">Choose a Course</option>
+        <option value="Java Full Stack">Java Full Stack</option>
+        <option value="Python Full Stack">Python Full Stack</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Data Analytics">Data Analytics</option>
+    </select>
+    <br><br>
+
+    <lable><b>Preferred Batch</b></lable>
+    <br>
+    <input type="radio" name="Batch"> Weekday</input> &nbsp; <input type="radio" name="Batch"> Weekend</input>
+    <br><br>
+
+    <lable><b>Learning Mode</b></lable>
+    <br>
+    <input type="radio" name="Mode"> Online</input> &nbsp; <input type="radio" name="Batch"> Offline</input>
+    <br><br>
+
+    <lable><b>Technical Skills Known</b></lable>
+    <br>
+    <input type="radio" name="Skills"> HTML</input> &nbsp; <input type="radio" name="SKills"> CSS</input> &nbsp; 
+    <input type="radio" name="SKills"> Java</input> &nbsp; <input type="radio" name="SKills"> Python</input>
+    <br><br>
+
+    <h2>4. Additional Information</h2>
+    <hr style="border: 1px solid lightseagreen;">
+    <br>
+    
+    <label><b>Address</b></label>
+    <br>
+    <textarea rows="5" cols="140px" placeholder="Enter Your Address"></textarea>
+    <br><br>
+
+    <label><b>Why do you want to join this course?</b></label>
+    <br>
+    <textarea rows="5" cols="140px" placeholder="Write a few lines"></textarea>
+    <br><br>
+
+    <label><b>Upload Resume (PDF)</b></label>
+    <br>
+    <input type="file" >
+    <br>
+    <input type="checkbox"> I agree to the terms and conditions.</input>
+    <br><br>
+
+    <input style="padding: 7px 20px; color:white; background-color: darkblue; border-radius: 5px;" type="submit" value="Submit Application">&nbsp;
+    <input style="padding: 7px 15px; color:white;background-color: darkgray; border-radius: 5px;" type="submit" value="Reset Form">
+
+    </div>
+</body>
+</html>
